@@ -1,16 +1,13 @@
-# João Victor Ribeiro Oliveira
+# Olá, eu sou o João Victor 👋
 
-**Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor Back End em formação**
+### Estudante de ADS e desenvolvedor back end em formação
 
-Cajazeiras, Paraíba, Brasil
-
----
-
-Estudante de Análise e Desenvolvimento de Sistemas no IFPB (Campus Cajazeiras), com formação técnica em Informática e experiência em suporte técnico, atuando na manutenção, diagnóstico e resolução de problemas.
+Sou estudante do IFPB (Campus Cajazeiras), com formação técnica em Informática e passagem pelo suporte técnico, onde aprendi a diagnosticar e resolver problemas na prática. Gosto de entender como as coisas funcionam por baixo dos panos, pesquisar novas tecnologias e escrever código.
 
 ## Tecnologias
 
-Python · C · JavaScript · HTML · CSS
+- **Linguagens:** Python, C, JavaScript
+- **Front end:** HTML, CSS
 
 ## Contato
 
