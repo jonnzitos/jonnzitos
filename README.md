@@ -4,7 +4,7 @@
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** no **IFPB (Campus Cajazeiras)**, com formação técnica em **Informática** e experiência em **suporte técnico**, onde aprendi na prática a diagnosticar e resolver problemas.
 
-Gosto de entender como as coisas funcionam por baixo dos panos, explorar novas tecnologias e transformar curiosidade em código — com foco em **desenvolvimento back end** e aprendizado contínuo.
+Gosto de entender como as coisas funcionam por baixo dos panos, explorar novas tecnologias e transformar curiosidade em código. Com foco em **desenvolvimento back end** e aprendizado contínuo.
 
 ## Tecnologias
 
@@ -22,6 +22,4 @@ Gosto de entender como as coisas funcionam por baixo dos panos, explorar novas t
 ## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-victor-ribeiro-oliveira-710940250/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joao.oliveira.30@academico.ifpb.edu.br)
-
-Sinta-se à vontade para entrar em contato — estou sempre aberto a conexões, trocas de conhecimento e novas oportunidades de aprendizado.
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaaovictor.dev@proton.me)
